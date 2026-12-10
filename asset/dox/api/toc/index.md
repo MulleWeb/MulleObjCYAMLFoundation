@@ -156,7 +156,7 @@ the detector does not claim it.
 
 ### 3.4. `MulleObjCYAMLFoundation.h`
 
-- `#define MULLE_OBJC_YAML_FOUNDATION_VERSION` — packed `major << 20 | minor << 8 | patch`.
+- `#define MULLE_OBJC_YAML_FOUNDATION_VERSION` — packed `major << 20 | minor << 8 | patch`; currently `0.0.2`.
 - `static inline unsigned int MulleObjCYAMLFoundation_get_version_major( void);`
 - `static inline unsigned int MulleObjCYAMLFoundation_get_version_minor( void);`
 - `static inline unsigned int MulleObjCYAMLFoundation_get_version_patch( void);`

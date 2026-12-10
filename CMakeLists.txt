@@ -8,7 +8,7 @@
 #
 cmake_minimum_required( VERSION 3.13...99.99)
 
-project( MulleObjCYAMLFoundation VERSION 0.0.1 LANGUAGES C)
+project( MulleObjCYAMLFoundation VERSION 0.0.2 LANGUAGES C)
 
 # Force-link this library into its consumers. Objective-C libraries with
 # atinit/atexit constructors want this ON, so their objects end up in the
