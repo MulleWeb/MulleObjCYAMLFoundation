@@ -10,7 +10,6 @@
       repo="MulleObjCYAMLFoundation";
       homepage="https://github.com/MulleWeb/MulleObjCYAMLFoundation";
       license="BSD-3-Clause";
-      version="0.0.2";
    };
    dependencies =
    (
